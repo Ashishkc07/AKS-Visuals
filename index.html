@@ -4,112 +4,1094 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AKS Visuals — Real Stories Through Visuals</title>
-<meta name="description" content="AKS Visuals by Ashish Khatri KC: photography, videography, graphic design and SEO & digital.">
+<meta name="description" content="AKS Visuals by Ashish Khatri KC in Lisbon: photography, videography, graphic design, web design, and SEO & digital services. Message us on WhatsApp at +351 920050017.">
 <meta property="og:title" content="AKS Visuals — Real Stories Through Visuals">
-<meta property="og:description" content="AKS Visuals by Ashish Khatri KC: photography, videography, graphic design and SEO & digital.">
+<meta property="og:description" content="AKS Visuals by Ashish Khatri KC in Lisbon: photography, videography, graphic design, web design, and SEO & digital services.">
+<meta name="theme-color" content="#0d0f10">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="nav" id="nav">
-  <a href="#top" class="brand" aria-label="AKS Visuals home"><span class="mono-sm">AKS</span><span>A K S Visuals</span></a>
-  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
-  <nav id="menu">
-    <a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact" class="pill">Contact</a>
-  </nav>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#home" class="brand" data-nav="home" aria-label="AKS Visuals home">
+      <img src="/assets/aistudio/Ashish_Logo_a8bcb1a5.jpg" alt="" class="brand-mark" referrerpolicy="no-referrer">
+      <span class="brand-name">AKS Visuals</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Primary">
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#services" data-nav="services">Services</a>
+      <a href="#portfolio" data-nav="portfolio">Portfolio</a>
+      <a href="#reviews" data-nav="reviews">Reviews</a>
+      <a href="#about" data-nav="about">About</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+      <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="mobile-only-cta">Chat on WhatsApp</a>
+    </nav>
+
+    <div class="header-action">
+      <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm header-wa">
+        <svg viewBox="0 0 24 24" class="icon-wa" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15L2 22l5.15-1.35A10 10 0 1 0 12 2Zm0 18.2a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-3.06.8.82-2.98-.2-.31A8.2 8.2 0 1 1 12 20.2Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.17.25-.64.8-.78.97-.15.17-.29.19-.54.06a6.73 6.73 0 0 1-1.98-1.22 7.45 7.45 0 0 1-1.38-1.71c-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.13-.55-1.34-.76-1.83-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.55c.13.17 1.74 2.66 4.21 3.73.59.25 1.05.4 1.4.51.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+        <span>WhatsApp</span>
+      </a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
 </header>
 
 <main id="top">
-<section class="hero" id="hero">
-  <div class="glow" id="glow"></div>
-  <div class="mono" aria-hidden="true">AKS</div>
-  <h1 class="wordmark">A K S Visuals</h1>
-  <div class="rule"></div>
-  <p class="tag">Real stories</p>
-  <p class="tag big">Through visuals</p>
-  <ul class="disciplines">
-    <li>Photography</li><li>Videography</li><li>Graphic Design</li><li>SEO</li>
-  </ul>
-</section>
+  <!-- PAGE: HOME -->
+  <section class="page-view is-active" id="view-home" data-page="home" aria-label="Home">
+    <div class="hero">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-split">
+          <div class="hero-copy">
+            <p class="eyebrow hero-anim" style="--d: 0ms">Creative Studio <span aria-hidden="true">·</span> Lisbon, Portugal</p>
+            <h1 class="hero-title hero-anim" style="--d: 80ms">Real stories through visuals.</h1>
+            <p class="hero-lead hero-anim" style="--d: 160ms">AKS Visuals brings photography, videography, graphic design, web design, and SEO under one roof. Clear creative direction, fast turnaround, and direct communication on WhatsApp from first brief to final delivery.</p>
+            <div class="hero-actions hero-anim" style="--d: 240ms">
+              <a href="#portfolio" data-nav="portfolio" class="btn btn-primary">Explore Portfolio</a>
+              <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20would%20like%20to%20book%20a%20project." target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                <svg viewBox="0 0 24 24" class="icon-wa" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15L2 22l5.15-1.35A10 10 0 1 0 12 2Zm0 18.2a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-3.06.8.82-2.98-.2-.31A8.2 8.2 0 1 1 12 20.2Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.17.25-.64.8-.78.97-.15.17-.29.19-.54.06a6.73 6.73 0 0 1-1.98-1.22 7.45 7.45 0 0 1-1.38-1.71c-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.13-.55-1.34-.76-1.83-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.55c.13.17 1.74 2.66 4.21 3.73.59.25 1.05.4 1.4.51.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+                <span>Message on WhatsApp</span>
+              </a>
+            </div>
+            <div class="hero-direct-meta hero-anim" style="--d: 300ms">
+              <a href="tel:+351920050017" class="tabular">+351 920 050 017</a>
+              <span aria-hidden="true">·</span>
+              <a href="mailto:ashishkc04@gmail.com">ashishkc04@gmail.com</a>
+            </div>
+          </div>
 
-<section class="sec" id="services">
-  <h2>What we make</h2>
-  <div class="svc">
-    <article>
-      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 14h9l3-5h12l3 5h9a2 2 0 0 1 2 2v21a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V16a2 2 0 0 1 2-2Z"/><circle cx="24" cy="26" r="8" fill="#0b0e0f"/><circle cx="24" cy="26" r="4"/></svg>
-      <h3>Photography</h3><p>Portraits, events, products and places, shot to tell the story of the moment.</p>
-    </article>
-    <article>
-      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="12" width="29" height="24" rx="4"/><path d="m36 22 9-6v16l-9-6Z"/></svg>
-      <h3>Videography</h3><p>Films, reels and brand stories, from first frame to final grade.</p>
-    </article>
-    <article>
-      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M42 5C28 7 16 15 12 30l6 6C33 32 40 20 42 5Z"/><path d="M10 33 4 44l11-6Z"/></svg>
-      <h3>Graphic design</h3><p>Logos, identities, print and social visuals with a clear point of view.</p>
-    </article>
-    <article>
-      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="20" r="13" fill="none" stroke="#b6e011" stroke-width="5"/><path d="m30 30 13 13" stroke="#b6e011" stroke-width="5" stroke-linecap="round"/></svg>
-      <h3>SEO &amp; digital</h3><p>Search-ready websites and content that help the right people find you.</p>
-    </article>
-  </div>
-</section>
+          <!-- Editorial Photo & Client Showcase Mosaic (replaces large standalone logo) -->
+          <div class="hero-mosaic hero-anim" style="--d: 140ms" aria-label="Featured studio work">
+            <button type="button" class="mosaic-tile mosaic-main" data-open-work="0" aria-label="View Garden Editorial Portrait">
+              <img src="/assets/aistudio/Salina_Edited_7360134d.jpg" alt="Outdoor color-graded portrait photography" class="img-top" referrerpolicy="no-referrer">
+              <div class="work-scrim"></div>
+              <div class="mosaic-caption">
+                <span>Photography · Portrait</span>
+                <strong>Garden Editorial</strong>
+              </div>
+            </button>
 
-<section class="sec" id="work">
-  <div class="head">
-    <h2>Selected work</h2>
-    <div class="filters" role="tablist" aria-label="Filter work">
-      <button class="on" data-f="all">All</button><button data-f="photo">Photography</button><button data-f="video">Videography</button><button data-f="design">Design</button>
+            <div class="mosaic-stack">
+              <button type="button" class="mosaic-tile mosaic-web" data-goto-portfolio="web" aria-label="View Smart Travel website case study">
+                <div class="mosaic-web-canvas">
+                  <img src="/assets/aistudio/Logo_without_background_copy_f20297df.jpg" alt="Smart Travel and Money Transfer logo" referrerpolicy="no-referrer">
+                </div>
+                <div class="mosaic-caption-bar">
+                  <span>Live Web Design</span>
+                  <strong>Smart Travel ↗</strong>
+                </div>
+              </button>
+
+              <button type="button" class="mosaic-tile mosaic-studio" data-open-work="3" aria-label="View Creative Director at Work studio photo">
+                <img src="/assets/aistudio/DSC_0142_copy_c8c6c650.jpg" alt="Ashish Khatri KC working on laptop in dark studio" class="img-top" referrerpolicy="no-referrer">
+                <div class="work-scrim"></div>
+                <div class="mosaic-caption">
+                  <span>Studio · Design</span>
+                  <strong>Behind the Desk</strong>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-column Discipline Strip -->
+        <div class="service-strip hero-anim" style="--d: 360ms" role="list" aria-label="Core studio disciplines">
+          <a href="#services" data-nav="services" class="strip-item" role="listitem">
+            <span class="strip-num tabular">01</span>
+            <span class="strip-title">Photography</span>
+            <span class="strip-desc">Portraits, studio sessions, events &amp; products</span>
+          </a>
+          <a href="#services" data-nav="services" class="strip-item" role="listitem">
+            <span class="strip-num tabular">02</span>
+            <span class="strip-title">Videography</span>
+            <span class="strip-desc">Brand films, reels, editing &amp; color grading</span>
+          </a>
+          <a href="#services" data-nav="services" class="strip-item" role="listitem">
+            <span class="strip-num tabular">03</span>
+            <span class="strip-title">Graphic Design</span>
+            <span class="strip-desc">Logos, business cards, print &amp; social assets</span>
+          </a>
+          <a href="#services" data-nav="services" class="strip-item" role="listitem">
+            <span class="strip-num tabular">04</span>
+            <span class="strip-title">Web &amp; SEO</span>
+            <span class="strip-desc">Business websites, search readiness &amp; growth</span>
+          </a>
+        </div>
+      </div>
     </div>
-  </div>
-  <div class="grid" id="grid">
-    <figure data-c="photo" class="t1"><figcaption><b>Faces of the Valley</b>Photography</figcaption></figure>
-    <figure data-c="video" class="t2"><figcaption><b>Festival Season</b>Videography</figcaption></figure>
-    <figure data-c="design" class="t3"><figcaption><b>Brand Identity Suite</b>Graphic design</figcaption></figure>
-    <figure data-c="photo" class="t4"><figcaption><b>Studio Portraits</b>Photography</figcaption></figure>
-    <figure data-c="video" class="t5"><figcaption><b>Brand Film</b>Videography</figcaption></figure>
-    <figure data-c="design" class="t6"><figcaption><b>Poster Series</b>Graphic design</figcaption></figure>
-  </div>
-  <p class="note">Replace these tiles with your photos: set a <code>background-image</code> on <code>.t1</code> to <code>.t6</code> in style.css.</p>
-</section>
 
-<section class="sec about" id="about">
-  <div>
-    <h2>Ashish Khatri KC</h2>
-    <p class="role">Creative Director</p>
-  </div>
-  <div>
-    <p>AKS Visuals brings photography, film, design and search together under one creative direction. Every project starts with the story, then finds the frame, the colour and the words that carry it.</p>
-    <div class="stats">
-      <div><strong data-n="4">0</strong><span>disciplines, one studio</span></div>
-      <div><strong data-n="100" data-s="%">0</strong><span>story-led work</span></div>
+    <!-- Subtle Editorial Marquee Divider -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Photography</span><span class="sep">/</span>
+        <span>Videography</span><span class="sep">/</span>
+        <span>Graphic Design</span><span class="sep">/</span>
+        <span>Web Design</span><span class="sep">/</span>
+        <span>Brand Identity</span><span class="sep">/</span>
+        <span>SEO &amp; Digital</span><span class="sep">/</span>
+        <span>Lisbon &amp; Worldwide</span><span class="sep">/</span>
+        <span>Photography</span><span class="sep">/</span>
+        <span>Videography</span><span class="sep">/</span>
+        <span>Graphic Design</span><span class="sep">/</span>
+        <span>Web Design</span><span class="sep">/</span>
+        <span>Brand Identity</span><span class="sep">/</span>
+        <span>SEO &amp; Digital</span><span class="sep">/</span>
+        <span>Lisbon &amp; Worldwide</span><span class="sep">/</span>
+      </div>
     </div>
-  </div>
-</section>
 
-<section class="sec contact" id="contact">
-  <h2>Let’s tell your story</h2>
-  <div class="cwrap">
-    <div class="info">
-      <a href="tel:+351920050017"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11 11 0 0 0 3.5.56 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.2.2 2.4.56 3.5a1 1 0 0 1-.25 1Z"/></svg>+351 920050017</a>
-      <a href="mailto:ashishkc04@gmail.com"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7L4 7v1.5l8 5 8-5V7Z"/></svg>ashishkc04@gmail.com</a>
+    <!-- Quick Destination Directory on Home -->
+    <div class="section home-directory">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Explore the Studio</p>
+            <h2>Choose where to start.</h2>
+          </div>
+          <p class="section-sub">Each section has its own focused page so you can browse services, portfolio work, pricing estimates, or contact details without endless scrolling.</p>
+        </div>
+
+        <div class="hub-grid">
+          <a href="#portfolio" data-nav="portfolio" class="hub-card">
+            <span class="hub-num tabular">01</span>
+            <h3>Portfolio &amp; Live Web Work</h3>
+            <p>Browse 11 studio portraits, logos, print cards, social graphics, and the live Smart Travel &amp; Money Transfer website.</p>
+            <span class="hub-link">Open Portfolio <span aria-hidden="true">→</span></span>
+          </a>
+          <a href="#services" data-nav="services" class="hub-card">
+            <span class="hub-num tabular">02</span>
+            <h3>Services &amp; Packages</h3>
+            <p>Compare photography, videography, graphic design, and SEO capabilities alongside transparent starting packages.</p>
+            <span class="hub-link">View Services <span aria-hidden="true">→</span></span>
+          </a>
+          <a href="#reviews" data-nav="reviews" class="hub-card">
+            <span class="hub-num tabular">03</span>
+            <h3>Reviews &amp; FAQ</h3>
+            <p>Read client feedback across photography, branding, and web projects plus answers to common booking questions.</p>
+            <span class="hub-link">Read Reviews <span aria-hidden="true">→</span></span>
+          </a>
+          <a href="#estimator" data-nav="estimator" class="hub-card">
+            <span class="hub-num tabular">04</span>
+            <h3>Quote Estimator</h3>
+            <p>Pick your service, scope, and add-ons for an indicative EUR range you can send straight to WhatsApp.</p>
+            <span class="hub-link">Build Estimate <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+      </div>
     </div>
-    <form id="form" novalidate>
-      <label>Name<input name="name" required autocomplete="name"></label>
-      <label>Email<input name="email" type="email" required autocomplete="email"></label>
-      <label>Service
-        <select name="service"><option>Photography</option><option>Videography</option><option>Graphic Design</option><option>SEO &amp; Digital</option></select>
-      </label>
-      <label>Your project<textarea name="msg" rows="4" required></textarea></label>
-      <button type="submit" class="pill solid">Send message</button>
-      <p class="status" id="status" role="status"></p>
-    </form>
-  </div>
-</section>
+  </section>
+
+  <!-- PAGE: SERVICES -->
+  <section class="page-view" id="view-services" data-page="services" aria-label="Services" hidden>
+    <div class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Capabilities &amp; Packages</p>
+        <h1>Four disciplines, one creative direction.</h1>
+        <p class="page-lead">Every service is planned together so your photography, video, print identity, website, and search visibility speak with the same clarity.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <div class="services-grid">
+          <article class="service-card service-card-featured">
+            <div class="service-top">
+              <span class="service-index tabular">01.</span>
+              <svg viewBox="0 0 24 24" class="service-icon" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3>Photography &amp; Retouching</h3>
+            <p>Clean studio headshots, vibrant outdoor portraits, event coverage, and commercial product shoots finished with natural skin retouching and balanced color grading.</p>
+            <p class="service-meta">Portraits <span aria-hidden="true">·</span> Studio <span aria-hidden="true">·</span> Color Grading <span aria-hidden="true">·</span> Events</p>
+            <div class="service-foot">
+              <span class="service-price tabular">From €120</span>
+              <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20would%20like%20to%20book%20a%20Photography%20session." target="_blank" rel="noopener noreferrer" class="text-link">Inquire on WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-index tabular">02.</span>
+              <svg viewBox="0 0 24 24" class="service-icon" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m16 10 5-3v10l-5-3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Videography &amp; Reels</h3>
+            <p>Short-form vertical reels, brand stories, promotional videos, and event highlight films shot, edited, and color graded for web and social platforms.</p>
+            <p class="service-meta">Brand Films <span aria-hidden="true">·</span> Social Reels <span aria-hidden="true">·</span> Editing <span aria-hidden="true">·</span> Grading</p>
+            <div class="service-foot">
+              <span class="service-price tabular">From €180</span>
+              <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20would%20like%20to%20discuss%20Videography." target="_blank" rel="noopener noreferrer" class="text-link">Inquire on WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-index tabular">03.</span>
+              <svg viewBox="0 0 24 24" class="service-icon" aria-hidden="true"><path d="M12 19 19 12 22 15 15 22 12 19Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m2 2 7.586 7.586" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3>Graphic Design &amp; Print</h3>
+            <p>Bespoke monograms, full brand identities, front-and-back business cards, posters, wedding and event graphics, and cohesive social media templates built for real businesses.</p>
+            <p class="service-meta">Logos <span aria-hidden="true">·</span> Business Cards <span aria-hidden="true">·</span> Print <span aria-hidden="true">·</span> Social Kits</p>
+            <div class="service-foot">
+              <span class="service-price tabular">From €95</span>
+              <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20need%20Graphic%20Design%20and%20branding%20work." target="_blank" rel="noopener noreferrer" class="text-link">Inquire on WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="service-card service-card-featured">
+            <div class="service-top">
+              <span class="service-index tabular">04.</span>
+              <svg viewBox="0 0 24 24" class="service-icon" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Web Design &amp; SEO</h3>
+            <p>Responsive business websites with WhatsApp booking integration, technical site audits, on-page keyword optimization, and local search visibility so customers discover you first.</p>
+            <p class="service-meta">Websites <span aria-hidden="true">·</span> On-Page SEO <span aria-hidden="true">·</span> Local Search <span aria-hidden="true">·</span> Content</p>
+            <div class="service-foot">
+              <span class="service-price tabular">From €150</span>
+              <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20would%20like%20help%20with%20Web%20Design%20and%20SEO." target="_blank" rel="noopener noreferrer" class="text-link">Inquire on WhatsApp</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Packages</p>
+            <h2>Clear starting options for every stage.</h2>
+          </div>
+          <a href="#estimator" data-nav="estimator" class="btn btn-outline">Open Quote Estimator</a>
+        </div>
+
+        <div class="packages-grid">
+          <article class="package-card">
+            <h3>Portrait &amp; Social</h3>
+            <p class="package-sub">Ideal for personal branding, LinkedIn headshots, and creators.</p>
+            <div class="package-price tabular">€120 <span>starting</span></div>
+            <ul class="package-list">
+              <li>1-hour studio or outdoor session</li>
+              <li>10 edited &amp; color-graded photos</li>
+              <li>Web and social media exports</li>
+              <li>Direct WhatsApp proof selection</li>
+            </ul>
+            <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20am%20interested%20in%20the%20Portrait%20%26%20Social%20package%20(%E2%82%AC120)." target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">Book on WhatsApp</a>
+          </article>
+
+          <article class="package-card package-highlight">
+            <h3>Brand Identity Kit</h3>
+            <p class="package-sub">Built for startups, local shops, and independent professionals.</p>
+            <div class="package-price tabular">€240 <span>starting</span></div>
+            <ul class="package-list">
+              <li>Custom logo &amp; monogram design</li>
+              <li>Front &amp; back business card layout</li>
+              <li>Color palette &amp; typography guide</li>
+              <li>Print-ready PDF &amp; social profile kit</li>
+            </ul>
+            <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20am%20interested%20in%20the%20Brand%20Identity%20Kit%20(%E2%82%AC240)." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Book on WhatsApp</a>
+          </article>
+
+          <article class="package-card">
+            <h3>Full Studio &amp; SEO</h3>
+            <p class="package-sub">Complete visual content and search visibility for growing brands.</p>
+            <div class="package-price tabular">€450 <span>starting</span></div>
+            <ul class="package-list">
+              <li>Brand photo shoot + 2 edited reels</li>
+              <li>Graphics for web &amp; promotions</li>
+              <li>On-page SEO audit &amp; metadata</li>
+              <li>Priority WhatsApp coordination</li>
+            </ul>
+            <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20am%20interested%20in%20the%20Full%20Studio%20%26%20SEO%20package%20(%E2%82%AC450)." target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">Book on WhatsApp</a>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">How We Work</p>
+            <h2>Simple, direct, from message to delivery.</h2>
+          </div>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <span class="step-num tabular">01</span>
+            <h3>Brief on WhatsApp</h3>
+            <p>Share your goal, reference look, and timeline directly with Ashish for a clear plan and fixed quote.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num tabular">02</span>
+            <h3>Shoot or Concept</h3>
+            <p>We schedule your studio or location shoot, or craft initial logo, print, web, and SEO concepts.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num tabular">03</span>
+            <h3>Edit &amp; Refine</h3>
+            <p>Color grading, skin retouching, motion cuts, and design revisions handled cleanly with direct feedback.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num tabular">04</span>
+            <h3>Ready to Publish</h3>
+            <p>Receive high-resolution web, print, and social-ready exports prepared to launch right away.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE: PORTFOLIO -->
+  <section class="page-view" id="view-portfolio" data-page="portfolio" aria-label="Portfolio" hidden>
+    <div class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Selected Work</p>
+        <h1>Web design, portraits, print, and brand identity.</h1>
+        <p class="page-lead">Click any project to open the fullscreen viewer, or launch the live Smart Travel &amp; Money Transfer website designed by AKS Visuals.</p>
+      </div>
+    </div>
+
+    <div class="section section-alt">
+      <div class="container">
+        <div class="filter-bar portfolio-filters" role="tablist" aria-label="Filter portfolio items">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All Work</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web">Web Design</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="portraits">Portraits</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="branding">Branding &amp; Print</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="social">Social &amp; Events</button>
+        </div>
+
+        <!-- Featured Live Website Case Study -->
+        <article class="work-case-study" data-category="web">
+          <div class="case-browser" aria-hidden="true">
+            <div class="browser-chrome">
+              <div class="browser-dots"><span></span><span></span><span></span></div>
+              <div class="browser-url">smarttravelandmoneytransfer.com</div>
+            </div>
+            <div class="browser-viewport">
+              <div class="browser-hero-mock">
+                <div class="browser-logo-box">
+                  <img src="/assets/aistudio/Logo_without_background_copy_f20297df.jpg" alt="Smart Travel & Money Transfer logo" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+                </div>
+                <div class="browser-mock-copy">
+                  <span class="mock-kicker">Lisbon, Portugal · Est. 2015</span>
+                  <h4>Worldwide Flights &amp; Live EUR Remittance Desk</h4>
+                  <div class="mock-services">
+                    <span>Flight Ticketing</span>
+                    <span>·</span>
+                    <span>Money Transfers</span>
+                    <span>·</span>
+                    <span>Visa Support</span>
+                    <span>·</span>
+                    <span>WhatsApp Desk</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="case-info">
+            <p class="eyebrow">Featured Website <span aria-hidden="true">·</span> Designed by AKS Visuals</p>
+            <h3>Smart Travel &amp; Money Transfer</h3>
+            <p>A complete multi-service business website and brand identity built for a Lisbon travel, remittance, and documentation desk—engineered around fast WhatsApp inquiries, clear service segmentation, live utility sections, and mobile-first speed.</p>
+            <p class="case-meta">Web Design <span aria-hidden="true">·</span> Brand Logo <span aria-hidden="true">·</span> UX Architecture <span aria-hidden="true">·</span> SEO Setup</p>
+            <div class="case-actions">
+              <a href="https://smarttravelandmoneytransfer.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <span>Visit Live Website</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20saw%20the%20Smart%20Travel%20website%20in%20your%20portfolio%20and%20would%20like%20a%20similar%20website." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Request Similar Website</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Row 1: 3 Portrait Cards (4 + 4 + 4) -->
+          <button type="button" class="work-card work-span-4" data-category="portraits" data-index="0" aria-label="Open Garden Editorial Portrait in full view">
+            <div class="work-media work-ratio-portrait media-fallback">
+              <img src="/assets/aistudio/Salina_Edited_7360134d.jpg" alt="Outdoor color-graded portrait photography in vibrant floral garden" class="img-top" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+              <div class="work-scrim"></div>
+            </div>
+            <div class="work-caption">
+              <span class="work-meta">Photography <span aria-hidden="true">·</span> Portrait &amp; Color Grading</span>
+              <h3>Garden Editorial Portrait</h3>
+            </div>
+          </button>
+
+          <button type="button" class="work-card work-span-4" data-category="portraits" data-index="1" aria-label="Open Studio Headshot — White Knit in full view">
+            <div class="work-media work-ratio-portrait media-fallback">
+              <img src="/assets/aistudio/Ashish_Professional_Photo_f1a06f9b.jpg" alt="Clean executive studio headshot portrait on dark charcoal backdrop" class="img-top" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+              <div class="work-scrim"></div>
+            </div>
+            <div class="work-caption">
+              <span class="work-meta">Photography <span aria-hidden="true">·</span> Executive Studio Portrait</span>
+              <h3>Studio Headshot — White Knit</h3>
+            </div>
+          </button>
+
+          <button type="button" class="work-card work-span-4" data-category="portraits" data-index="2" aria-label="Open Studio Session — Editorial in full view">
+            <div class="work-media work-ratio-portrait media-fallback">
+              <img src="/assets/aistudio/Edited_Photo_36933681.jpg" alt="Studio portrait of Ashish Khatri KC with soft directional key light" class="img-top" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+              <div class="work-scrim"></div>
+            </div>
+            <div class="work-caption">
+              <span class="work-meta">Photography <span aria-hidden="true">·</span> Studio Lighting &amp; Retouch</span>
+              <h3>Studio Session — Editorial</h3>
+            </div>
+          </button>
+
+          <!-- Row 2: Studio Lifestyle (7) + Wedding Social Graphic (5) -->
+          <button type="button" class="work-card work-span-7 work-tall-row" data-category="portraits" data-index="3" aria-label="Open Creative Director at Work in full view">
+            <div class="work-media work-ratio-fill media-fallback">
+              <img src="/assets/aistudio/DSC_0142_copy_c8c6c650.jpg" alt="Creative Director Ashish Khatri KC working on laptop in dark studio" class="img-top" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+              <div class="work-scrim"></div>
+            </div>
+            <div class="work-caption">
+              <span class="work-meta">Photography <span aria-hidden="true">·</span> Editorial Lifestyle</span>
+              <h3>Creative Director at Work</h3>
+            </div>
+          </button>
+
+          <button type="button" class="work-card work-card-framed work-span-5 work-tall-row" data-category="social" data-index="4" aria-label="Open Wedding Feature Post in full view">
+            <div class="work-media work-ratio-post media-fallback">
+              <img src="/assets/aistudio/Facebook_Post_Size_copy_9b686987.jpg" alt="Wedding congratulations social media post graphic for Rohit Poudel and Simran Khadka" class="img-contain-light" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </div>
+            <div class="work-caption-bar">
+              <span class="work-meta">Social &amp; Events <span aria-hidden="true">·</span> Wedding Graphic</span>
+              <h3>Wedding Feature Post</h3>
+            </div>
+          </button>
+
+          <!-- Row 3: Ashish.KC Visuals Burgundy/Gold Edition (6 + 6) -->
+          <button type="button" class="work-card work-span-6" data-category="branding" data-index="5" aria-label="Open Ashish.KC Visuals Business Card in full view">
+            <div class="work-media work-ratio-land media-fallback">
+              <img src="/assets/aistudio/Front_Side_d3d0b0ff.jpg" alt="Ashish.KC Visuals burgundy and black business card with gold aperture logo and Lisbon address" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+              <div class="work-scrim"></div>
+            </div>
+            <div class="work-caption">
+              <span class="work-meta">Graphic Design <span aria-hidden="true">·</span> Print Business Card</span>
+              <h3>Ashish.KC Visuals — Card Front</h3>
+            </div>
+          </button>
+
+          <button type="button" class="work-card work-span-6" data-category="branding" data-index="6" aria-label="Open Ashish.KC Aperture Mark in full view">
+            <div class="work-media work-ratio-land work-bg-black media-fallback">
+              <img src="/assets/aistudio/Back_side_05209527.jpg" alt="Ashish.KC Visuals gold shutter aperture logo on matte black" class="img-contain" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+              <div class="work-scrim"></div>
+            </div>
+            <div class="work-caption">
+              <span class="work-meta">Brand Identity <span aria-hidden="true">·</span> Logo &amp; Card Reverse</span>
+              <h3>Ashish.KC Aperture Mark</h3>
+            </div>
+          </button>
+
+          <!-- Row 4: AKS Visuals Identity Cards (6 + 6) -->
+          <button type="button" class="work-card work-span-6" data-category="branding" data-index="7" aria-label="Open AKS Visuals Identity Front in full view">
+            <div class="work-media work-ratio-land media-fallback">
+              <img src="/assets/aistudio/Ashish_Front_Design_34a49683.jpg" alt="AKS Visuals business card front design with monogram and four services" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+              <div class="work-scrim"></div>
+            </div>
+            <div class="work-caption">
+              <span class="work-meta">Graphic Design <span aria-hidden="true">·</span> Business Card Front</span>
+              <h3>AKS Visuals Identity — Front</h3>
+            </div>
+          </button>
+
+          <button type="button" class="work-card work-span-6" data-category="branding" data-index="8" aria-label="Open AKS Visuals Identity Back in full view">
+            <div class="work-media work-ratio-land media-fallback">
+              <img src="/assets/aistudio/Ashish_Back_Design_c9914d1b.jpg" alt="AKS Visuals business card back layout with Creative Director details and services" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+              <div class="work-scrim"></div>
+            </div>
+            <div class="work-caption">
+              <span class="work-meta">Graphic Design <span aria-hidden="true">·</span> Print Collateral Layout</span>
+              <h3>AKS Visuals Identity — Back</h3>
+            </div>
+          </button>
+
+          <!-- Row 5: Brand Logos (6 + 6) -->
+          <button type="button" class="work-card work-card-framed work-span-6" data-category="branding" data-index="9" aria-label="Open Smart Travel & Money Transfer Logo in full view">
+            <div class="work-media work-ratio-land work-bg-white">
+              <img src="/assets/aistudio/Logo_without_background_copy_f20297df.jpg" alt="Smart Travel & Money Transfer logo designed by AKS Visuals" class="img-contain-pad" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </div>
+            <div class="work-caption-bar">
+              <span class="work-meta">Brand Identity <span aria-hidden="true">·</span> Client Logo Design</span>
+              <h3>Smart Travel &amp; Money Transfer</h3>
+            </div>
+          </button>
+
+          <button type="button" class="work-card work-card-framed work-span-6" data-category="branding" data-index="10" aria-label="Open AKS Monogram System in full view">
+            <div class="work-media work-ratio-land work-bg-logo media-fallback">
+              <img src="/assets/aistudio/Ashish_Logo_a8bcb1a5.jpg" alt="AKS Visuals sculpted metallic monogram and serif wordmark" class="img-contain-zoom" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </div>
+            <div class="work-caption-bar">
+              <span class="work-meta">Brand Identity <span aria-hidden="true">·</span> Logo &amp; Wordmark</span>
+              <h3>AKS Monogram System</h3>
+            </div>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE: ESTIMATOR -->
+  <section class="page-view" id="view-estimator" data-page="estimator" aria-label="Quote Estimator" hidden>
+    <div class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Instant Quote Desk</p>
+        <h1>Build a quick estimate before we chat.</h1>
+        <p class="page-lead">Select your service, scope, and optional add-ons to see an indicative EUR range, then send your brief directly to WhatsApp in one tap.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <div class="estimator-layout">
+          <div class="estimator-controls">
+            <div class="est-group">
+              <span class="est-label">1. Select service</span>
+              <div class="est-options" id="estService" role="radiogroup" aria-label="Select service">
+                <button type="button" class="est-btn active" data-value="photo" data-label="Photography" data-base="120" data-days="4">Photography</button>
+                <button type="button" class="est-btn" data-value="video" data-label="Videography" data-base="180" data-days="6">Videography</button>
+                <button type="button" class="est-btn" data-value="design" data-label="Graphic Design" data-base="95" data-days="3">Graphic Design</button>
+                <button type="button" class="est-btn" data-value="seo" data-label="Web &amp; SEO" data-base="150" data-days="7">Web &amp; SEO</button>
+              </div>
+            </div>
+
+            <div class="est-group">
+              <span class="est-label">2. Project scope</span>
+              <div class="est-options" id="estScope" role="radiogroup" aria-label="Select scope">
+                <button type="button" class="est-btn active" data-value="starter" data-label="Starter" data-mult="1" data-extra-days="0">Starter</button>
+                <button type="button" class="est-btn" data-value="standard" data-label="Business Growth" data-mult="1.8" data-extra-days="2">Business Growth</button>
+                <button type="button" class="est-btn" data-value="campaign" data-label="Full Campaign" data-mult="3" data-extra-days="5">Full Campaign</button>
+              </div>
+            </div>
+
+            <div class="est-group">
+              <span class="est-label">3. Optional add-ons</span>
+              <div class="est-addons" id="estAddons">
+                <label class="addon-check">
+                  <input type="checkbox" value="40" data-label="48h express turnaround" data-days="-2">
+                  <span>48h express turnaround</span>
+                  <span class="addon-price tabular">+€40</span>
+                </label>
+                <label class="addon-check">
+                  <input type="checkbox" value="55" data-label="Social media resize &amp; cutdown pack">
+                  <span>Social media resize pack</span>
+                  <span class="addon-price tabular">+€55</span>
+                </label>
+                <label class="addon-check">
+                  <input type="checkbox" value="65" data-label="Source / high-res archive files">
+                  <span>Source / archive files</span>
+                  <span class="addon-price tabular">+€65</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <aside class="estimator-summary" aria-live="polite">
+            <div class="summary-top">
+              <span class="summary-kicker">Indicative Estimate</span>
+              <div class="summary-price tabular" id="estPrice">€120 – €155</div>
+              <p class="summary-note" id="estTurnaround">Estimated turnaround: 4 business days</p>
+            </div>
+
+            <div class="summary-divider"></div>
+
+            <dl class="summary-details">
+              <div>
+                <dt>Service</dt>
+                <dd id="sumService">Photography</dd>
+              </div>
+              <div>
+                <dt>Scope</dt>
+                <dd id="sumScope">Starter</dd>
+              </div>
+              <div>
+                <dt>Add-ons</dt>
+                <dd id="sumAddons">None selected</dd>
+              </div>
+            </dl>
+
+            <p class="summary-disclaimer">Final pricing is confirmed on WhatsApp based on location, shoot duration, and revision rounds. No payment required to request a quote.</p>
+
+            <div class="summary-actions">
+              <a id="estWaLink" href="https://wa.me/351920050017" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+                <svg viewBox="0 0 24 24" class="icon-wa" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15L2 22l5.15-1.35A10 10 0 1 0 12 2Zm0 18.2a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-3.06.8.82-2.98-.2-.31A8.2 8.2 0 1 1 12 20.2Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.17.25-.64.8-.78.97-.15.17-.29.19-.54.06a6.73 6.73 0 0 1-1.98-1.22 7.45 7.45 0 0 1-1.38-1.71c-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.13-.55-1.34-.76-1.83-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.55c.13.17 1.74 2.66 4.21 3.73.59.25 1.05.4 1.4.51.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+                <span>Send Quote on WhatsApp</span>
+              </a>
+              <button type="button" id="estCopyBtn" class="btn btn-outline btn-full">Copy Quote Summary</button>
+            </div>
+            <p class="inline-feedback" id="estFeedback" role="status"></p>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE: REVIEWS & FAQ -->
+  <section class="page-view" id="view-reviews" data-page="reviews" aria-label="Client Reviews and FAQ" hidden>
+    <div class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Client Feedback &amp; Help</p>
+        <h1>Reviews &amp; frequently asked questions.</h1>
+        <p class="page-lead">Direct feedback from clients across photography, print identity, social graphics, and web projects—plus quick answers before you book.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Client Stories</p>
+            <h2>Trusted by businesses, creators, and families.</h2>
+          </div>
+          <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20would%20like%20to%20share%20a%20review%20about%20my%20project." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Share a Review on WhatsApp</a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“Ashish designed our complete Smart Travel &amp; Money Transfer website and logo from scratch. Clients now check services and reach us on WhatsApp in seconds.”</blockquote>
+            <div class="review-author">
+              <strong>Smart Travel &amp; Money Transfer</strong>
+              <span>Web Design &amp; Branding <span aria-hidden="true">·</span> Lisbon</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“The studio portrait lighting and retouching felt completely natural. Proof selection over WhatsApp was fast and the final headshots arrived ahead of schedule.”</blockquote>
+            <div class="review-author">
+              <strong>Sujan Thapa</strong>
+              <span>Executive Portrait Session <span aria-hidden="true">·</span> Lisbon</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“Our business card and logo came out sharp, modern, and print-ready on the first pass. Everything matched our brand colours and typography cleanly.”</blockquote>
+            <div class="review-author">
+              <strong>Nisha Gurung</strong>
+              <span>Brand Identity &amp; Print <span aria-hidden="true">·</span> Portugal</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“The outdoor portrait colour grading looked rich without feeling artificial. Ashish made everyone comfortable during the shoot and delivered crisp exports for social media.”</blockquote>
+            <div class="review-author">
+              <strong>Salina Adhikari</strong>
+              <span>Outdoor Editorial Portrait <span aria-hidden="true">·</span> Lisbon</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“We needed a thoughtful wedding congratulations post designed quickly for our family. The framing, typography, and layout were ready to share the very next day.”</blockquote>
+            <div class="review-author">
+              <strong>Rohit &amp; Simran</strong>
+              <span>Wedding Social Graphic <span aria-hidden="true">·</span> Event Design</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“Having photography, short-form reels, graphics, and SEO guidance in one place saved us weeks of coordinating multiple freelancers. Direct, reliable communication.”</blockquote>
+            <div class="review-author">
+              <strong>Bikram Shrestha</strong>
+              <span>Content &amp; Local SEO <span aria-hidden="true">·</span> Small Business</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="reviews-note">Have you recently worked with AKS Visuals? Send your feedback on WhatsApp to be featured here.</p>
+      </div>
+    </div>
+
+    <div class="section section-alt" id="faq">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-intro">
+            <p class="eyebrow">FAQ</p>
+            <h2>Common questions, answered clearly.</h2>
+            <p class="section-sub">Still have a question about shoot locations, printing, or website timelines? Message us directly on WhatsApp and we will reply quickly.</p>
+            <div class="faq-cta">
+              <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20have%20a%20question%20about%20booking." target="_blank" rel="noopener noreferrer" class="btn btn-primary">Ask on WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="faq-list" id="faqList">
+            <div class="faq-item is-open">
+              <button type="button" class="faq-trigger" aria-expanded="true">
+                <span>How do I book a photo shoot, video, or design project?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>The fastest way is to message us on WhatsApp at +351 920 050 017 with your preferred service, date, and reference style. You can also build an indicative quote in the Estimator or email ashishkc04@gmail.com.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Where is AKS Visuals located and do you travel on-location?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>Our studio desk is at Rua da Graça 60-1, 1170-170 Lisbon, Portugal. We shoot in-studio and on-location across Lisbon and surrounding areas, and deliver graphic design, websites, and SEO remotely worldwide.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>How long does delivery take?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>Standard delivery is 3 to 4 business days for graphic design and portrait retouching, and 5 to 7 business days for edited videos or website setups. An optional 48-hour express turnaround is available for urgent projects.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Do you build business websites like Smart Travel &amp; Money Transfer?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>Yes. We design mobile-friendly business websites tailored to local and international brands—complete with clean service pages, WhatsApp booking buttons, custom logo integration, and foundational SEO setup.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>What file formats will I receive at handover?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>Photos and social graphics are exported in crisp high-resolution JPEG/PNG sized for web and social media. Business cards and print collateral include print-ready PDF files with proper bleed. Source archive files can be added on request.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Are revisions included before final delivery?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>Every photography, video, design, and website package includes dedicated revision feedback via WhatsApp before final export so you are completely confident in the finished work.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>How do pricing and confirmation work?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>Use the Quote Estimator for an indicative EUR range with no payment required. Once we review your location, shoot length, and deliverables on WhatsApp, we confirm a clear fixed quote before work begins.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE: ABOUT -->
+  <section class="page-view" id="view-about" data-page="about" aria-label="About" hidden>
+    <div class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Creative Director</p>
+        <h1>Ashish Khatri KC</h1>
+        <p class="page-lead">Photography, film, graphic design, web design, and SEO united under one attentive studio in Lisbon.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media media-fallback">
+            <img src="/assets/aistudio/Edited_Photo_36933681.jpg" alt="Ashish Khatri KC, Creative Director of AKS Visuals" class="img-top" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+          </div>
+
+          <div class="about-copy">
+            <h2>Real stories, crafted cleanly from frame to launch.</h2>
+            <p class="about-lead">Based at Rua da Graça 60-1 in Lisbon and working with local businesses, creators, and families, AKS Visuals brings visual storytelling and practical digital growth together.</p>
+            <p class="about-body">Instead of juggling separate freelancers for your headshots, business cards, social videos, website, and search visibility, every asset is planned and finished together—giving your brand a sharper, more trustworthy presence online and in print.</p>
+
+            <div class="about-stats">
+              <div>
+                <strong class="tabular">4</strong>
+                <span>Core creative disciplines</span>
+              </div>
+              <div>
+                <strong class="tabular">1</strong>
+                <span>Direct WhatsApp desk</span>
+              </div>
+              <div>
+                <strong class="tabular">100%</strong>
+                <span>Story-led direction</span>
+              </div>
+            </div>
+
+            <div class="about-actions">
+              <a href="https://wa.me/351920050017?text=Hello%20Ashish%2C%20I%20would%20like%20to%20work%20with%20AKS%20Visuals." target="_blank" rel="noopener noreferrer" class="btn btn-primary">Talk Directly on WhatsApp</a>
+              <a href="#portfolio" data-nav="portfolio" class="btn btn-outline">Browse Portfolio</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE: CONTACT -->
+  <section class="page-view" id="view-contact" data-page="contact" aria-label="Contact" hidden>
+    <div class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Contact Desk</p>
+        <h1>Let’s tell your story.</h1>
+        <p class="page-lead">Reach out directly via WhatsApp for the fastest response, or send your project brief below.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-desk">
+            <div class="desk-primary">
+              <span class="desk-label">WhatsApp Direct</span>
+              <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="desk-number tabular">+351 920 050 017</a>
+              <p class="desk-hours">Rua da Graça 60-1, 1170-170 Lisbon <span aria-hidden="true">·</span> Mon – Sat, 09:00 – 20:00</p>
+              <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+                <svg viewBox="0 0 24 24" class="icon-wa" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15L2 22l5.15-1.35A10 10 0 1 0 12 2Zm0 18.2a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-3.06.8.82-2.98-.2-.31A8.2 8.2 0 1 1 12 20.2Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.17.25-.64.8-.78.97-.15.17-.29.19-.54.06a6.73 6.73 0 0 1-1.98-1.22 7.45 7.45 0 0 1-1.38-1.71c-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.13-.55-1.34-.76-1.83-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.55c.13.17 1.74 2.66 4.21 3.73.59.25 1.05.4 1.4.51.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+                <span>Open WhatsApp Chat</span>
+              </a>
+            </div>
+
+            <div class="quick-prompts">
+              <span class="desk-label">Quick WhatsApp messages</span>
+              <a href="https://wa.me/351920050017?text=Hi%20Ashish%2C%20I%20would%20like%20to%20book%20a%20portrait%20or%20studio%20photo%20shoot." target="_blank" rel="noopener noreferrer" class="prompt-row">
+                <span>Book a photo shoot</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://wa.me/351920050017?text=Hi%20Ashish%2C%20I%20need%20a%20logo%20and%20business%20card%20design%20quote." target="_blank" rel="noopener noreferrer" class="prompt-row">
+                <span>Logo &amp; business card quote</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://wa.me/351920050017?text=Hi%20Ashish%2C%20I%20am%20looking%20for%20videography%20or%20social%20reels%20editing." target="_blank" rel="noopener noreferrer" class="prompt-row">
+                <span>Video &amp; reels inquiry</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://wa.me/351920050017?text=Hi%20Ashish%2C%20I%20would%20like%20a%20website%20or%20SEO%20consultation." target="_blank" rel="noopener noreferrer" class="prompt-row">
+                <span>Website &amp; SEO consultation</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <div class="desk-links">
+              <a href="tel:+351920050017">
+                <span>Phone</span>
+                <strong class="tabular">+351 920 050 017</strong>
+              </a>
+              <a href="mailto:ashishkc04@gmail.com">
+                <span>Email</span>
+                <strong>ashishkc04@gmail.com</strong>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="fName">Your name
+                <input id="fName" name="name" type="text" required autocomplete="name" placeholder="Full name">
+              </label>
+              <label for="fPhone">WhatsApp / Phone
+                <input id="fPhone" name="phone" type="tel" autocomplete="tel" placeholder="+351 ...">
+              </label>
+            </div>
+            <div class="form-row">
+              <label for="fEmail">Email address
+                <input id="fEmail" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+              </label>
+              <label for="fService">Service needed
+                <select id="fService" name="service">
+                  <option value="Photography">Photography</option>
+                  <option value="Videography">Videography</option>
+                  <option value="Graphic Design">Graphic Design</option>
+                  <option value="Web Design &amp; SEO">Web Design &amp; SEO</option>
+                  <option value="Full Studio Package">Full Studio Package</option>
+                </select>
+              </label>
+            </div>
+            <label for="fMsg">Project details
+              <textarea id="fMsg" name="msg" rows="5" required placeholder="Tell us about your shoot, brand design, website, or timeline..."></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" data-channel="whatsapp">Send via WhatsApp</button>
+              <button type="submit" class="btn btn-outline" data-channel="email">Send via Email</button>
+            </div>
+            <p class="inline-feedback" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer><span class="mono-sm">AKS</span> © <span id="yr"></span> AKS Visuals. Real stories through visuals.</footer>
+<!-- Studio Location & Interactive Google Map (Shown at the end above the footer) -->
+<section class="location-band" id="location" aria-label="Studio Location and Google Map">
+  <div class="container">
+    <div class="location-grid">
+      <div class="location-info">
+        <p class="eyebrow">Studio Location</p>
+        <h2>Find us in Lisbon.</h2>
+        <p class="location-lead">Visit our studio desk near Graça for portrait consultations, print samples, and project planning—or get instant directions below.</p>
+
+        <dl class="location-details">
+          <div>
+            <dt>Address</dt>
+            <dd>Rua da Graça 60-1<br>1170-170 Lisboa, Portugal</dd>
+          </div>
+          <div>
+            <dt>Hours</dt>
+            <dd>Mon – Sat <span aria-hidden="true">·</span> 09:00 – 20:00 (WET)</dd>
+          </div>
+          <div>
+            <dt>WhatsApp / Phone</dt>
+            <dd><a href="tel:+351920050017" class="tabular">+351 920 050 017</a></dd>
+          </div>
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:ashishkc04@gmail.com">ashishkc04@gmail.com</a></dd>
+          </div>
+        </dl>
+
+        <form class="directions-form" id="directionsForm" novalidate>
+          <label for="dirOrigin" class="dir-label">Get directions from your starting point</label>
+          <div class="dir-controls">
+            <input id="dirOrigin" name="origin" type="text" placeholder="e.g. Rossio, Lisbon Airport, or leave blank">
+            <div class="dir-modes" role="radiogroup" aria-label="Travel mode">
+              <button type="button" class="dir-mode active" data-mode="transit" aria-pressed="true">Transit</button>
+              <button type="button" class="dir-mode" data-mode="walking" aria-pressed="false">Walk</button>
+              <button type="button" class="dir-mode" data-mode="driving" aria-pressed="false">Drive</button>
+            </div>
+          </div>
+          <div class="location-actions">
+            <button type="submit" class="btn btn-primary">
+              <span>Get Directions</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+da+Gra%C3%A7a+60-1%2C+1170-170+Lisboa%2C+Portugal" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Open in Google Maps</a>
+          </div>
+          <p class="inline-feedback" id="dirStatus" role="status"></p>
+        </form>
+      </div>
+
+      <div class="location-map-wrap">
+        <iframe
+          title="AKS Visuals studio location — Rua da Graça 60-1, 1170-170 Lisboa, Portugal"
+          src="https://maps.google.com/maps?q=Rua%20da%20Gra%C3%A7a%2060-1%2C%201170-170%20Lisboa%2C%20Portugal&amp;t=&amp;z=17&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand-col">
+        <a href="#home" data-nav="home" class="footer-brand">
+          <img src="/assets/aistudio/Ashish_Logo_a8bcb1a5.jpg" alt="" class="footer-logo-mark" referrerpolicy="no-referrer">
+          <div>
+            <span class="footer-wordmark">AKS Visuals</span>
+            <p class="footer-address">Rua da Graça 60-1 <span aria-hidden="true">·</span> Lisbon</p>
+          </div>
+        </a>
+        <p class="footer-desc">Photography, videography, graphic design, web design, and SEO direction in Lisbon. Real stories through visuals.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Services and tools">
+        <h3 class="footer-col-title">Services &amp; Tools</h3>
+        <ul class="footer-links">
+          <li><a href="#estimator" data-nav="estimator">Quote Estimator</a></li>
+          <li><a href="#services" data-nav="services">Photography &amp; Video</a></li>
+          <li><a href="#services" data-nav="services">Graphic Design &amp; Print</a></li>
+          <li><a href="#services" data-nav="services">Web Design &amp; SEO</a></li>
+          <li><a href="#services" data-nav="services">All Services</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Studio and portfolio">
+        <h3 class="footer-col-title">Studio &amp; Portfolio</h3>
+        <ul class="footer-links">
+          <li><a href="#portfolio" data-nav="portfolio">Studio Portfolio</a></li>
+          <li><a href="#reviews" data-nav="reviews">Reviews &amp; FAQ</a></li>
+          <li><a href="#about" data-nav="about">About Ashish</a></li>
+          <li><a href="#contact" data-nav="contact">Contact Page</a></li>
+          <li><a href="#location">Find on Map</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-meta">
+      <div class="footer-bottom">
+        <p>© <span id="yr">2026</span> AKS Visuals <span aria-hidden="true">·</span> Lisboa, Portugal</p>
+        <div class="footer-contact">
+          <a href="tel:+351920050017" class="tabular">+351 920 050 017</a>
+          <span aria-hidden="true">·</span>
+          <a href="mailto:ashishkc04@gmail.com">ashishkc04@gmail.com</a>
+        </div>
+      </div>
+      <p class="footer-note">Indicative quote estimates and turnaround timelines are informational. Final pricing, shoot schedules, print specifications, and project terms are confirmed on WhatsApp prior to booking.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp Quick-Chat Button -->
+<a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener noreferrer" class="wa-fab" aria-label="Chat with AKS Visuals on WhatsApp (+351 920050017)">
+  <svg viewBox="0 0 24 24" class="icon-wa-fab" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15L2 22l5.15-1.35A10 10 0 1 0 12 2Zm0 18.2a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-3.06.8.82-2.98-.2-.31A8.2 8.2 0 1 1 12 20.2Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.17.25-.64.8-.78.97-.15.17-.29.19-.54.06a6.73 6.73 0 0 1-1.98-1.22 7.45 7.45 0 0 1-1.38-1.71c-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.13-.55-1.34-.76-1.83-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.55c.13.17 1.74 2.66 4.21 3.73.59.25 1.05.4 1.4.51.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+</a>
+
+<!-- Fullscreen Portfolio Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+  <div class="lightbox-backdrop" id="lbBackdrop"></div>
+  <div class="lightbox-panel">
+    <div class="lightbox-top">
+      <div>
+        <span class="lightbox-meta" id="lbMeta"></span>
+        <h3 id="lbTitle"></h3>
+      </div>
+      <div class="lightbox-controls">
+        <span class="lightbox-count tabular" id="lbCount">1 / 11</span>
+        <button type="button" class="lb-icon-btn" id="lbPrev" aria-label="Previous image">‹</button>
+        <button type="button" class="lb-icon-btn" id="lbNext" aria-label="Next image">›</button>
+        <button type="button" class="lb-icon-btn lb-close" id="lbClose" aria-label="Close lightbox">×</button>
+      </div>
+    </div>
+    <div class="lightbox-stage">
+      <img id="lbImg" src="" alt="" referrerpolicy="no-referrer">
+    </div>
+    <div class="lightbox-foot">
+      <p id="lbDesc"></p>
+      <a id="lbWa" href="https://wa.me/351920050017" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Book similar on WhatsApp</a>
+    </div>
+  </div>
+</div>
+
 <script src="script.js"></script>
 </body>
 </html>

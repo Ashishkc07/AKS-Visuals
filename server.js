@@ -17,11 +17,20 @@ const BLOCKED_PATHS = new Set([
 ]);
 
 app.use((req, res, next) => {
-  if (BLOCKED_PATHS.has(req.path) || req.path.startsWith('/.')) {
+  if (
+    BLOCKED_PATHS.has(req.path) ||
+    req.path.startsWith('/.') ||
+    req.path.startsWith('/.gmp_cache')
+  ) {
     return res.status(404).end();
   }
   next();
 });
+
+app.use(express.static(path.join(__dirname, 'public'), {
+  dotfiles: 'ignore',
+  maxAge: '7d',
+}));
 
 app.use(express.static(__dirname, { dotfiles: 'ignore' }));
 
