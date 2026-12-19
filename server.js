@@ -27,6 +27,11 @@ app.use((req, res, next) => {
   next();
 });
 
+app.use('/assets', express.static(path.join(__dirname, 'assets'), {
+  dotfiles: 'ignore',
+  maxAge: '7d',
+}));
+
 app.use(express.static(path.join(__dirname, 'public'), {
   dotfiles: 'ignore',
   maxAge: '7d',
