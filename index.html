@@ -656,8 +656,21 @@
             <p class="eyebrow">Client Stories</p>
             <h2>Trusted by businesses, creators, and families.</h2>
           </div>
-          <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20would%20like%20to%20share%20a%20review%20about%20my%20project." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Share a Review on WhatsApp</a>
+          <a href="#write-review" class="btn btn-primary" id="jumpWriteReview">Write a Review</a>
         </div>
+
+        <div class="reviews-summary-bar" aria-live="polite">
+          <div class="reviews-score">
+            <strong class="tabular" id="reviewsAvg">5.0</strong>
+            <div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+              <span class="reviews-total tabular" id="reviewsCount">6 reviews</span>
+            </div>
+          </div>
+          <p class="reviews-load-status" id="reviewsLoadStatus" role="status"></p>
+        </div>
+
+        <div class="reviews-grid reviews-live-grid" id="liveReviewsGrid" hidden aria-label="Visitor reviews"></div>
 
         <div class="reviews-grid">
           <article class="review-card">
@@ -715,7 +728,85 @@
           </article>
         </div>
 
-        <p class="reviews-note">Have you recently worked with AKS Visuals? Send your feedback on WhatsApp to be featured here.</p>
+        <div class="review-composer" id="write-review">
+          <div class="review-composer-intro">
+            <p class="eyebrow">Share Your Experience</p>
+            <h3>Leave a review for AKS Visuals.</h3>
+            <p>Worked with us on a portrait shoot, video, graphic design, or website? Share your honest feedback directly below — it appears live for future visitors.</p>
+            <p class="review-composer-alt">Prefer messaging instead? <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20would%20like%20to%20share%20a%20review%20about%20my%20project." target="_blank" rel="noopener noreferrer">Send feedback on WhatsApp ↗</a></p>
+          </div>
+
+          <div class="review-composer-panel">
+            <div class="review-auth-gate" id="reviewAuthGate">
+              <h4>Sign in to publish your review</h4>
+              <p>Quick Google verification helps keep studio reviews authentic and spam-free. Your email address is never shown publicly.</p>
+              <button type="button" class="btn btn-primary" id="reviewSignInBtn">
+                <span>Sign in with Google</span>
+              </button>
+            </div>
+
+            <div class="review-form-wrap" id="reviewFormWrap" hidden>
+              <div class="reviewer-bar">
+                <span id="reviewerBadge"></span>
+                <button type="button" class="review-signout-btn" id="reviewSignOutBtn">Sign out</button>
+              </div>
+
+              <form class="review-form" id="reviewForm" novalidate>
+                <div class="review-field">
+                  <span class="review-field-label">Your rating</span>
+                  <div class="star-picker-row">
+                    <div class="star-pick" role="radiogroup" aria-label="Star rating">
+                      <input type="radio" id="star1" name="revRating" value="1">
+                      <label for="star1" data-star="1" class="is-filled" aria-label="1 star">★</label>
+                      <input type="radio" id="star2" name="revRating" value="2">
+                      <label for="star2" data-star="2" class="is-filled" aria-label="2 stars">★</label>
+                      <input type="radio" id="star3" name="revRating" value="3">
+                      <label for="star3" data-star="3" class="is-filled" aria-label="3 stars">★</label>
+                      <input type="radio" id="star4" name="revRating" value="4">
+                      <label for="star4" data-star="4" class="is-filled" aria-label="4 stars">★</label>
+                      <input type="radio" id="star5" name="revRating" value="5" checked>
+                      <label for="star5" data-star="5" class="is-filled" aria-label="5 stars">★</label>
+                    </div>
+                    <span class="star-rating-label" id="revRatingLabel">5 / 5 — Excellent</span>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <label>Your name
+                    <input type="text" id="revName" maxlength="60" placeholder="Your name" required>
+                  </label>
+                  <label>Service
+                    <select id="revService" required>
+                      <option value="Photography">Photography</option>
+                      <option value="Videography">Videography</option>
+                      <option value="Graphic Design">Graphic Design</option>
+                      <option value="Web Design &amp; SEO">Web Design &amp; SEO</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </label>
+                </div>
+
+                <label>City or project context (optional)
+                  <input type="text" id="revLocation" maxlength="50" placeholder="e.g. Lisbon · Brand Launch">
+                </label>
+
+                <label>
+                  <span class="review-label-row">
+                    <span>Your review</span>
+                    <span class="review-char-count tabular" id="revCharCount">0 / 600</span>
+                  </span>
+                  <textarea id="revComment" rows="4" maxlength="600" placeholder="Tell others what it was like working with AKS Visuals..." required></textarea>
+                </label>
+
+                <div class="review-form-actions">
+                  <button type="submit" class="btn btn-primary" id="revSubmitBtn">Publish Review</button>
+                </div>
+              </form>
+            </div>
+
+            <p class="inline-feedback" id="revStatus" role="status"></p>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -1093,5 +1184,6 @@
 </div>
 
 <script src="script.js"></script>
+<script type="module" src="reviews.js"></script>
 </body>
 </html>

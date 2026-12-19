@@ -103,12 +103,24 @@
       document.getElementById('location')?.scrollIntoView({ behavior: 'smooth' });
       return;
     }
+    if (h === 'write-review') {
+      activatePage('reviews', { scroll: false, updateHash: false });
+      document.getElementById('write-review')?.scrollIntoView({ behavior: 'smooth' });
+      return;
+    }
     activatePage(validPages.has(h) ? h : 'home', { scroll: true, updateHash: false });
   });
 
   // Initial route from URL hash
   const initialHash = location.hash.replace('#', '').toLowerCase();
-  activatePage(validPages.has(initialHash) ? initialHash : 'home', { scroll: false, updateHash: false });
+  if (initialHash === 'write-review') {
+    activatePage('reviews', { scroll: false, updateHash: false });
+    requestAnimationFrame(() => {
+      document.getElementById('write-review')?.scrollIntoView({ behavior: 'smooth' });
+    });
+  } else {
+    activatePage(validPages.has(initialHash) ? initialHash : 'home', { scroll: false, updateHash: false });
+  }
 
   // Portfolio filtering (includes featured live website case study)
   const filterBtns = [...document.querySelectorAll('.filter-btn')];

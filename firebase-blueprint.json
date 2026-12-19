@@ -1,0 +1,81 @@
+{
+  "entities": {
+    "Review": {
+      "title": "Review",
+      "description": "A public client review submitted for AKS Visuals studio services.",
+      "type": "object",
+      "properties": {
+        "authorUid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the signed-in reviewer (never exposed publicly in the UI).",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "description": "Reviewer display name shown on the review card.",
+          "minLength": 2,
+          "maxLength": 60
+        },
+        "serviceType": {
+          "type": "string",
+          "description": "Studio service reviewed.",
+          "enum": [
+            "Photography",
+            "Videography",
+            "Graphic Design",
+            "Web Design & SEO",
+            "Other"
+          ]
+        },
+        "location": {
+          "type": "string",
+          "description": "Optional city or project context shown beside the service.",
+          "minLength": 0,
+          "maxLength": 50
+        },
+        "rating": {
+          "type": "integer",
+          "description": "Star rating from 1 to 5."
+        },
+        "comment": {
+          "type": "string",
+          "description": "Written feedback from the visitor.",
+          "minLength": 10,
+          "maxLength": 600
+        },
+        "status": {
+          "type": "string",
+          "description": "Publication status; always 'published' upon creation.",
+          "enum": [
+            "published"
+          ]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the review was created."
+        }
+      },
+      "required": [
+        "authorUid",
+        "name",
+        "serviceType",
+        "location",
+        "rating",
+        "comment",
+        "status",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/reviews/{reviewId}": {
+      "schema": {
+        "$ref": "#/entities/Review"
+      },
+      "description": "Publicly readable client reviews created by verified Google-authenticated visitors and deletable only by their author or the studio admin."
+    }
+  }
+}
