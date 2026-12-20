@@ -213,13 +213,14 @@
     });
   }
 
-  // Multi-page hash routing (Home, Services, Portfolio, Reviews, Estimator, About, Contact + #work/<id>)
-  const validPages = new Set(['home', 'services', 'portfolio', 'reviews', 'estimator', 'about', 'contact']);
+  // Multi-page hash routing (Home, Services, Portfolio, Blog, Reviews, Estimator, About, Contact + #work/<id> & #blog/<id>)
+  const validPages = new Set(['home', 'services', 'portfolio', 'blog', 'reviews', 'estimator', 'about', 'contact']);
   const pageViews = [...document.querySelectorAll('.page-view')];
   const navTriggers = [...document.querySelectorAll('[data-nav]')];
 
   const activatePage = (page, { scroll = true, updateHash = false } = {}) => {
     const target = validPages.has(page) ? page : 'home';
+    document.body.classList.toggle('is-home', target === 'home');
     pageViews.forEach((view) => {
       const match = view.dataset.page === target;
       view.hidden = !match;
@@ -570,7 +571,192 @@
     renderProcessStage(processStages[0].key);
   }
 
-  // Hashchange & initial route handling (supports #work/<id> deep links)
+  // Blog & Journal rendering + Article Reader modal
+  const blogPosts = Array.isArray(DATA.blogPosts) ? DATA.blogPosts : [];
+  const blogFeatured = document.getElementById('blogFeatured');
+  const blogGrid = document.getElementById('blogGrid');
+  const blogCount = document.getElementById('blogCount');
+  const blogFilterBtns = [...document.querySelectorAll('.blog-filter-btn')];
+  const blogReader = document.getElementById('blogReader');
+  const brBackdrop = document.getElementById('brBackdrop');
+  const brMeta = document.getElementById('brMeta');
+  const brTitle = document.getElementById('brTitle');
+  const brImg = document.getElementById('brImg');
+  const brExcerpt = document.getElementById('brExcerpt');
+  const brBody = document.getElementById('brBody');
+  const brTags = document.getElementById('brTags');
+  const brWa = document.getElementById('brWa');
+  const brShareBtn = document.getElementById('brShareBtn');
+  const brPrev = document.getElementById('brPrev');
+  const brNext = document.getElementById('brNext');
+  const brClose = document.getElementById('brClose');
+
+  let activeBlogIdx = 0;
+  let lastBlogTrigger = null;
+
+  const buildBlogMetaRow = (post) => {
+    const row = document.createElement('div');
+    row.className = 'blog-meta-row';
+    const cat = document.createElement('span');
+    cat.className = 'blog-cat';
+    cat.textContent = post.category;
+    const sep1 = document.createElement('span');
+    sep1.setAttribute('aria-hidden', 'true');
+    sep1.textContent = '·';
+    const date = document.createElement('span');
+    date.textContent = post.date;
+    const sep2 = document.createElement('span');
+    sep2.setAttribute('aria-hidden', 'true');
+    sep2.textContent = '·';
+    const rt = document.createElement('span');
+    rt.textContent = post.readTime;
+    row.append(cat, sep1, date, sep2, rt);
+    return row;
+  };
+
+  const renderBlogPostModal = (idx, updateDeepHash = true) => {
+    if (!blogPosts.length || !blogReader) return;
+    activeBlogIdx = (idx + blogPosts.length) % blogPosts.length;
+    const post = blogPosts[activeBlogIdx];
+    brMeta.textContent = `${post.category} · ${post.date} · ${post.readTime}`;
+    brTitle.textContent = post.title;
+    brImg.src = post.image;
+    brImg.alt = post.alt || post.title;
+    brExcerpt.textContent = post.excerpt;
+
+    brBody.replaceChildren();
+    (post.body || []).forEach((para) => {
+      const p = document.createElement('p');
+      p.textContent = para;
+      brBody.append(p);
+    });
+
+    brTags.replaceChildren();
+    (post.tags || []).forEach((tag) => {
+      const li = document.createElement('li');
+      li.textContent = tag;
+      brTags.append(li);
+    });
+
+    brWa.href = waUrl(`Hi AKS Visuals, I just read "${post.title}" on your blog and would love to chat.`);
+    if (updateDeepHash && post.id) {
+      history.replaceState(null, '', `#blog/${post.id}`);
+    }
+  };
+
+  const openBlogPost = (postId, trigger = null) => {
+    const idx = blogPosts.findIndex((p) => p.id === postId);
+    if (idx === -1 || !blogReader) return false;
+    lastBlogTrigger = trigger;
+    renderBlogPostModal(idx, true);
+    blogReader.hidden = false;
+    document.body.style.overflow = 'hidden';
+    brClose?.focus();
+    return true;
+  };
+
+  const closeBlogReader = () => {
+    if (!blogReader) return;
+    blogReader.hidden = true;
+    document.body.style.overflow = '';
+    if (location.hash.startsWith('#blog/')) {
+      history.replaceState(null, '', '#blog');
+    }
+    if (lastBlogTrigger) lastBlogTrigger.focus();
+  };
+
+  const buildBlogCard = (post, isFeatured) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = isFeatured ? 'blog-featured-card' : 'blog-card';
+    btn.setAttribute('aria-label', `Read article: ${post.title}`);
+
+    const media = document.createElement('div');
+    media.className = isFeatured ? 'blog-featured-media media-fallback' : 'blog-card-media media-fallback';
+    const img = document.createElement('img');
+    img.src = post.image;
+    img.alt = post.alt || post.title;
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    img.referrerPolicy = 'no-referrer';
+    media.append(img);
+
+    const body = document.createElement('div');
+    body.className = isFeatured ? 'blog-featured-body' : 'blog-card-body';
+
+    const title = document.createElement('h3');
+    title.textContent = post.title;
+
+    const excerpt = document.createElement('p');
+    excerpt.textContent = post.excerpt;
+
+    const cta = document.createElement('span');
+    cta.className = 'hub-link';
+    cta.append(document.createTextNode('Read Article '));
+    const arrow = document.createElement('span');
+    arrow.setAttribute('aria-hidden', 'true');
+    arrow.textContent = '→';
+    cta.append(arrow);
+
+    body.append(buildBlogMetaRow(post), title, excerpt, cta);
+    btn.append(media, body);
+    btn.addEventListener('click', () => openBlogPost(post.id, btn));
+    return btn;
+  };
+
+  const renderBlogList = (category = 'all') => {
+    if (!blogFeatured || !blogGrid) return;
+    const filtered = category === 'all'
+      ? blogPosts
+      : blogPosts.filter((p) => p.category === category);
+
+    blogFilterBtns.forEach((b) => {
+      const on = b.dataset.blogFilter === category;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', String(on));
+    });
+
+    if (blogCount) {
+      blogCount.textContent = `${filtered.length} ${filtered.length === 1 ? 'article' : 'articles'}`;
+    }
+
+    blogFeatured.replaceChildren();
+    blogGrid.replaceChildren();
+
+    if (!filtered.length) return;
+    const lead = filtered[0];
+    const rest = filtered.slice(1);
+    blogFeatured.append(buildBlogCard(lead, true));
+    rest.forEach((post) => blogGrid.append(buildBlogCard(post, false)));
+  };
+
+  blogFilterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => renderBlogList(btn.dataset.blogFilter));
+  });
+
+  if (brClose) brClose.addEventListener('click', closeBlogReader);
+  if (brBackdrop) brBackdrop.addEventListener('click', closeBlogReader);
+  if (brPrev) brPrev.addEventListener('click', () => renderBlogPostModal(activeBlogIdx - 1, true));
+  if (brNext) brNext.addEventListener('click', () => renderBlogPostModal(activeBlogIdx + 1, true));
+  if (brShareBtn) {
+    brShareBtn.addEventListener('click', () => {
+      const post = blogPosts[activeBlogIdx];
+      if (!post) return;
+      const url = `${location.origin}${location.pathname}#blog/${post.id}`;
+      copyText(url, 'Article link');
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (!blogReader || blogReader.hidden) return;
+    if (e.key === 'Escape') closeBlogReader();
+    if (e.key === 'ArrowLeft') renderBlogPostModal(activeBlogIdx - 1, true);
+    if (e.key === 'ArrowRight') renderBlogPostModal(activeBlogIdx + 1, true);
+  });
+
+  renderBlogList('all');
+
+  // Hashchange & initial route handling (supports #work/<id> & #blog/<id> deep links)
   const handleHash = (hashStr, isInitial = false) => {
     const clean = hashStr.replace('#', '');
     const lower = clean.toLowerCase();
@@ -582,6 +768,11 @@
     if (lower.startsWith('work/')) {
       const deepId = lower.slice('work/'.length);
       if (openWorkById(deepId)) return;
+    }
+    if (lower.startsWith('blog/')) {
+      const deepId = lower.slice('blog/'.length);
+      activatePage('blog', { scroll: false, updateHash: false });
+      if (openBlogPost(deepId, null)) return;
     }
     activatePage(validPages.has(lower) ? lower : 'home', { scroll: !isInitial, updateHash: false });
   };
