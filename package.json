@@ -7,13 +7,9 @@
     "dev": "node server.js",
     "start": "node server.js",
     "build": "node -e \"console.log('Static site ready')\"",
-    "lint": "node --check server.js && node --check script.js && node --check reviews.js"
+    "lint": "node --check server.js && node --check projects-data.js && node --check script.js"
   },
   "dependencies": {
     "express": "^5.1.0"
-  },
-  "devDependencies": {
-    "@firebase/eslint-plugin-security-rules": "^0.0.2",
-    "eslint": "^10.17.0"
   }
 }

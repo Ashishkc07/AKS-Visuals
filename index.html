@@ -14,12 +14,13 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="grain" aria-hidden="true"></div>
 <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
 <header class="site-header" id="siteHeader">
   <div class="container header-inner">
     <a href="#home" class="brand" data-nav="home" aria-label="AKS Visuals home">
-      <img src="assets/aks-logo.jpg" alt="" class="brand-mark" referrerpolicy="no-referrer">
+      <img src="assets/aks-monogram-icon.jpg" alt="" class="brand-mark" referrerpolicy="no-referrer">
       <span class="brand-name">AKS Visuals</span>
     </a>
 
@@ -52,8 +53,8 @@
     <div class="hero">
       <div class="hero-ambient" aria-hidden="true"></div>
       <div class="container">
-        <div class="hero-split">
-          <div class="hero-copy">
+        <div class="hero-centered">
+          <div class="hero-copy hero-copy-centered">
             <p class="eyebrow hero-anim" style="--d: 0ms">Creative Studio <span aria-hidden="true">·</span> Lisbon, Portugal</p>
             <h1 class="hero-title hero-anim" style="--d: 80ms">Real stories through visuals.</h1>
             <p class="hero-lead hero-anim" style="--d: 160ms">AKS Visuals brings photography, videography, graphic design, web design, and SEO under one roof. Clear creative direction, fast turnaround, and direct communication on WhatsApp from first brief to final delivery.</p>
@@ -68,39 +69,6 @@
               <a href="tel:+351920050017" class="tabular">+351 920 050 017</a>
               <span aria-hidden="true">·</span>
               <a href="mailto:ashishkc04@gmail.com">ashishkc04@gmail.com</a>
-            </div>
-          </div>
-
-          <!-- Editorial Photo & Client Showcase Mosaic (replaces large standalone logo) -->
-          <div class="hero-mosaic hero-anim" style="--d: 140ms" aria-label="Featured studio work">
-            <button type="button" class="mosaic-tile mosaic-main" data-open-work="0" aria-label="View Garden Editorial Portrait">
-              <img src="assets/salina-portrait.jpg" alt="Outdoor color-graded portrait photography" class="img-top" referrerpolicy="no-referrer">
-              <div class="work-scrim"></div>
-              <div class="mosaic-caption">
-                <span>Photography · Portrait</span>
-                <strong>Garden Editorial</strong>
-              </div>
-            </button>
-
-            <div class="mosaic-stack">
-              <button type="button" class="mosaic-tile mosaic-web" data-goto-portfolio="web" aria-label="View Smart Travel website case study">
-                <div class="mosaic-web-canvas">
-                  <img src="assets/smart-travel-logo.jpg" alt="Smart Travel and Money Transfer logo" referrerpolicy="no-referrer">
-                </div>
-                <div class="mosaic-caption-bar">
-                  <span>Live Web Design</span>
-                  <strong>Smart Travel ↗</strong>
-                </div>
-              </button>
-
-              <button type="button" class="mosaic-tile mosaic-studio" data-open-work="3" aria-label="View Creative Director at Work studio photo">
-                <img src="assets/ashish-behind-the-scenes.jpg" alt="Ashish Khatri KC working on laptop in dark studio" class="img-top" referrerpolicy="no-referrer">
-                <div class="work-scrim"></div>
-                <div class="mosaic-caption">
-                  <span>Studio · Design</span>
-                  <strong>Behind the Desk</strong>
-                </div>
-              </button>
             </div>
           </div>
         </div>
@@ -151,8 +119,90 @@
       </div>
     </div>
 
+    <!-- Featured Completed Projects (Hillside Eco-Cottages & Tihar Family Celebration) -->
+    <div class="section section-alt featured-projects-sec" id="featuredProjects" aria-labelledby="featuredProjectsTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Recent Projects</p>
+            <h2 id="featuredProjectsTitle">Featured work delivered.</h2>
+          </div>
+          <a href="#portfolio" data-nav="portfolio" class="btn btn-outline">View All 13 Projects <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="featured-projects-grid">
+          <button type="button" class="featured-project-card" data-open-work="11" aria-label="Open Hillside Eco-Cottages case study">
+            <div class="featured-project-media media-fallback">
+              <img src="assets/hillside-eco-cottages.jpg" alt="Row of turquoise and bamboo thatched eco-cottages nestled against lush green hillside forest" class="img-center" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </div>
+            <div class="featured-project-body">
+              <div class="featured-project-top">
+                <span class="work-meta">Photography <span aria-hidden="true">·</span> Architecture &amp; Travel</span>
+                <span class="featured-project-year tabular">2026</span>
+              </div>
+              <h3>Hillside Eco-Cottages</h3>
+              <p>Wide architectural travel capture highlighting turquoise-trimmed thatched eco-cottages framed against lush mountain woodland with natural daylight grading.</p>
+              <span class="hub-link">Inspect Project <span aria-hidden="true">→</span></span>
+            </div>
+          </button>
+
+          <button type="button" class="featured-project-card" data-open-work="12" aria-label="Open Tihar Family Celebration case study">
+            <div class="featured-project-media media-fallback">
+              <img src="assets/tihar-family-portrait.jpg" alt="Multigenerational Nepali family celebration portrait wearing marigold garlands and traditional attire" class="img-family-crop" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </div>
+            <div class="featured-project-body">
+              <div class="featured-project-top">
+                <span class="work-meta">Photography <span aria-hidden="true">·</span> Cultural &amp; Family Event</span>
+                <span class="featured-project-year tabular">2026</span>
+              </div>
+              <h3>Tihar Family Celebration</h3>
+              <p>Vibrant multigenerational festival group portrait capturing warm family connection, traditional attire, and marigold garlands with crisp balanced exposure.</p>
+              <span class="hub-link">Inspect Project <span aria-hidden="true">→</span></span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive Before / After Colour Grade Lab (uses existing studio photos only) -->
+    <div class="section grade-sec" id="gradeLab" aria-labelledby="gradeTitle">
+      <div class="container">
+        <div class="section-head grade-head">
+          <div>
+            <p class="eyebrow">Post-Production Lab</p>
+            <h2 id="gradeTitle">Inside the colour grade.</h2>
+          </div>
+          <div class="grade-controls">
+            <div class="grade-photos" id="gradePhotos" role="group" aria-label="Choose studio photo"></div>
+            <div class="lut-bar" id="lutBar" role="group" aria-label="Choose colour grade look"></div>
+          </div>
+        </div>
+
+        <div class="compare-wrap">
+          <div class="compare" id="compare" style="--split: 52%;">
+            <img class="cmp-img cmp-after" id="cmpAfter" src="assets/hillside-eco-cottages.jpg" alt="Final studio colour grade preview" referrerpolicy="no-referrer">
+            <div class="cmp-before-clip" aria-hidden="true">
+              <img class="cmp-img cmp-before" id="cmpBefore" src="assets/hillside-eco-cottages.jpg" alt="" referrerpolicy="no-referrer">
+            </div>
+            <span class="cmp-badge cmp-badge-l">Flat RAW / LOG</span>
+            <span class="cmp-badge cmp-badge-r" id="cmpAfterBadge">Editorial Gold</span>
+            <div class="cmp-divider" aria-hidden="true">
+              <span class="cmp-handle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18-6-6 6-6"/><path d="m15 6 6 6-6 6"/></svg>
+              </span>
+            </div>
+            <input type="range" class="cmp-range" id="cmpRange" min="0" max="100" value="52" aria-label="Compare flat RAW/LOG look with graded finish">
+          </div>
+          <div class="compare-meta">
+            <p id="lutNote">Warm golden highlights, rich pine shadows, and balanced natural skin tones.</p>
+            <span class="cmp-percent tabular" id="cmpPercent">52% split</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <!-- Quick Destination Directory on Home -->
-    <div class="section home-directory">
+    <div class="section home-directory home-directory-bordered">
       <div class="container">
         <div class="section-head">
           <div>
@@ -166,7 +216,7 @@
           <a href="#portfolio" data-nav="portfolio" class="hub-card">
             <span class="hub-num tabular">01</span>
             <h3>Portfolio &amp; Live Web Work</h3>
-            <p>Browse 11 studio portraits, logos, print cards, social graphics, and the live Smart Travel &amp; Money Transfer website.</p>
+            <p>Browse 13 photography works, logos, print cards, social graphics, and the live Smart Travel &amp; Money Transfer website.</p>
             <span class="hub-link">Open Portfolio <span aria-hidden="true">→</span></span>
           </a>
           <a href="#services" data-nav="services" class="hub-card">
@@ -326,27 +376,9 @@
           </div>
         </div>
 
-        <div class="process-grid">
-          <div class="process-step">
-            <span class="step-num tabular">01</span>
-            <h3>Brief on WhatsApp</h3>
-            <p>Share your goal, reference look, and timeline directly with Ashish for a clear plan and fixed quote.</p>
-          </div>
-          <div class="process-step">
-            <span class="step-num tabular">02</span>
-            <h3>Shoot or Concept</h3>
-            <p>We schedule your studio or location shoot, or craft initial logo, print, web, and SEO concepts.</p>
-          </div>
-          <div class="process-step">
-            <span class="step-num tabular">03</span>
-            <h3>Edit &amp; Refine</h3>
-            <p>Color grading, skin retouching, motion cuts, and design revisions handled cleanly with direct feedback.</p>
-          </div>
-          <div class="process-step">
-            <span class="step-num tabular">04</span>
-            <h3>Ready to Publish</h3>
-            <p>Receive high-resolution web, print, and social-ready exports prepared to launch right away.</p>
-          </div>
+        <div class="process-switch">
+          <div class="process-tabs" id="processTabs" role="tablist" aria-label="Studio workflow stages"></div>
+          <div class="process-panel" id="processPanel" role="tabpanel" aria-live="polite"></div>
         </div>
       </div>
     </div>
@@ -357,19 +389,23 @@
     <div class="page-banner">
       <div class="container">
         <p class="eyebrow">Selected Work</p>
-        <h1>Web design, portraits, print, and brand identity.</h1>
+        <h1>Web design, photography, print, and brand identity.</h1>
         <p class="page-lead">Click any project to open the fullscreen viewer, or launch the live Smart Travel &amp; Money Transfer website designed by AKS Visuals.</p>
       </div>
     </div>
 
     <div class="section section-alt">
       <div class="container">
-        <div class="filter-bar portfolio-filters" role="tablist" aria-label="Filter portfolio items">
-          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All Work</button>
-          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web">Web Design</button>
-          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="portraits">Portraits</button>
-          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="branding">Branding &amp; Print</button>
-          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="social">Social &amp; Events</button>
+        <div class="portfolio-toolbar">
+          <div class="filter-bar portfolio-filters" id="portfolioFilters" role="tablist" aria-label="Filter portfolio items">
+            <span class="filter-ink" id="filterInk" aria-hidden="true"></span>
+            <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All Work</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web">Web Design</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="photography">Photography</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="branding">Branding &amp; Print</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="social">Social &amp; Events</button>
+          </div>
+          <p class="portfolio-count tabular" id="portfolioCount" aria-live="polite">14 items</p>
         </div>
 
         <!-- Featured Live Website Case Study -->
@@ -417,8 +453,29 @@
         </article>
 
         <div class="portfolio-grid" id="portfolioGrid">
-          <!-- Row 1: 3 Portrait Cards (4 + 4 + 4) -->
-          <button type="button" class="work-card work-span-4" data-category="portraits" data-index="0" aria-label="Open Garden Editorial Portrait in full view">
+          <!-- Row 1: Featured Travel & Family Photography Pair (6 + 6) -->
+          <button type="button" class="work-card work-card-framed work-span-6" data-category="photography" data-index="11" aria-label="Open Hillside Eco-Cottages in full view">
+            <div class="work-media work-ratio-editorial media-fallback">
+              <img src="assets/hillside-eco-cottages.jpg" alt="Row of turquoise and bamboo thatched eco-cottages nestled against lush green hillside forest" class="img-center" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </div>
+            <div class="work-caption-bar">
+              <span class="work-meta">Photography <span aria-hidden="true">·</span> Architecture &amp; Travel</span>
+              <h3>Hillside Eco-Cottages</h3>
+            </div>
+          </button>
+
+          <button type="button" class="work-card work-card-framed work-span-6" data-category="photography social" data-index="12" aria-label="Open Tihar Family Celebration in full view">
+            <div class="work-media work-ratio-editorial media-fallback">
+              <img src="assets/tihar-family-portrait.jpg" alt="Multigenerational Nepali family celebration portrait wearing marigold garlands and traditional attire" class="img-family-crop" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </div>
+            <div class="work-caption-bar">
+              <span class="work-meta">Photography <span aria-hidden="true">·</span> Cultural &amp; Family Event</span>
+              <h3>Tihar Family Celebration</h3>
+            </div>
+          </button>
+
+          <!-- Row 2: 3 Portrait Cards (4 + 4 + 4) -->
+          <button type="button" class="work-card work-span-4" data-category="photography" data-index="0" aria-label="Open Garden Editorial Portrait in full view">
             <div class="work-media work-ratio-portrait media-fallback">
               <img src="assets/salina-portrait.jpg" alt="Outdoor color-graded portrait photography in vibrant floral garden" class="img-top" loading="lazy" decoding="async" referrerpolicy="no-referrer">
               <div class="work-scrim"></div>
@@ -429,7 +486,7 @@
             </div>
           </button>
 
-          <button type="button" class="work-card work-span-4" data-category="portraits" data-index="1" aria-label="Open Studio Headshot — White Knit in full view">
+          <button type="button" class="work-card work-span-4" data-category="photography" data-index="1" aria-label="Open Studio Headshot — White Knit in full view">
             <div class="work-media work-ratio-portrait media-fallback">
               <img src="assets/ashish-executive-portrait.jpg" alt="Clean executive studio headshot portrait on dark charcoal backdrop" class="img-top" loading="lazy" decoding="async" referrerpolicy="no-referrer">
               <div class="work-scrim"></div>
@@ -440,7 +497,7 @@
             </div>
           </button>
 
-          <button type="button" class="work-card work-span-4" data-category="portraits" data-index="2" aria-label="Open Studio Session — Editorial in full view">
+          <button type="button" class="work-card work-span-4" data-category="photography" data-index="2" aria-label="Open Studio Session — Editorial in full view">
             <div class="work-media work-ratio-portrait media-fallback">
               <img src="assets/ashish-studio-portrait.jpg" alt="Studio portrait of Ashish Khatri KC with soft directional key light" class="img-top" loading="lazy" decoding="async" referrerpolicy="no-referrer">
               <div class="work-scrim"></div>
@@ -451,8 +508,8 @@
             </div>
           </button>
 
-          <!-- Row 2: Studio Lifestyle (7) + Wedding Social Graphic (5) -->
-          <button type="button" class="work-card work-span-7 work-tall-row" data-category="portraits" data-index="3" aria-label="Open Creative Director at Work in full view">
+          <!-- Row 3: Studio Lifestyle (7) + Wedding Social Graphic (5) -->
+          <button type="button" class="work-card work-span-7 work-tall-row" data-category="photography" data-index="3" aria-label="Open Creative Director at Work in full view">
             <div class="work-media work-ratio-fill media-fallback">
               <img src="assets/ashish-behind-the-scenes.jpg" alt="Creative Director Ashish Khatri KC working on laptop in dark studio" class="img-top" loading="lazy" decoding="async" referrerpolicy="no-referrer">
               <div class="work-scrim"></div>
@@ -630,6 +687,7 @@
                 <svg viewBox="0 0 24 24" class="icon-wa" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15L2 22l5.15-1.35A10 10 0 1 0 12 2Zm0 18.2a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-3.06.8.82-2.98-.2-.31A8.2 8.2 0 1 1 12 20.2Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.17.25-.64.8-.78.97-.15.17-.29.19-.54.06a6.73 6.73 0 0 1-1.98-1.22 7.45 7.45 0 0 1-1.38-1.71c-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.13-.55-1.34-.76-1.83-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.55c.13.17 1.74 2.66 4.21 3.73.59.25 1.05.4 1.4.51.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
                 <span>Send Quote on WhatsApp</span>
               </a>
+              <button type="button" id="estToContactBtn" class="btn btn-outline btn-full">Carry brief to contact form</button>
               <button type="button" id="estCopyBtn" class="btn btn-outline btn-full">Copy Quote Summary</button>
             </div>
             <p class="inline-feedback" id="estFeedback" role="status"></p>
@@ -656,21 +714,8 @@
             <p class="eyebrow">Client Stories</p>
             <h2>Trusted by businesses, creators, and families.</h2>
           </div>
-          <a href="#write-review" class="btn btn-primary" id="jumpWriteReview">Write a Review</a>
+          <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20would%20like%20to%20share%20a%20review%20about%20my%20project." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Share a Review on WhatsApp</a>
         </div>
-
-        <div class="reviews-summary-bar" aria-live="polite">
-          <div class="reviews-score">
-            <strong class="tabular" id="reviewsAvg">5.0</strong>
-            <div>
-              <span class="review-stars" aria-hidden="true">★★★★★</span>
-              <span class="reviews-total tabular" id="reviewsCount">6 reviews</span>
-            </div>
-          </div>
-          <p class="reviews-load-status" id="reviewsLoadStatus" role="status"></p>
-        </div>
-
-        <div class="reviews-grid reviews-live-grid" id="liveReviewsGrid" hidden aria-label="Visitor reviews"></div>
 
         <div class="reviews-grid">
           <article class="review-card">
@@ -728,85 +773,7 @@
           </article>
         </div>
 
-        <div class="review-composer" id="write-review">
-          <div class="review-composer-intro">
-            <p class="eyebrow">Share Your Experience</p>
-            <h3>Leave a review for AKS Visuals.</h3>
-            <p>Worked with us on a portrait shoot, video, graphic design, or website? Share your honest feedback directly below — it appears live for future visitors.</p>
-            <p class="review-composer-alt">Prefer messaging instead? <a href="https://wa.me/351920050017?text=Hello%20AKS%20Visuals%2C%20I%20would%20like%20to%20share%20a%20review%20about%20my%20project." target="_blank" rel="noopener noreferrer">Send feedback on WhatsApp ↗</a></p>
-          </div>
-
-          <div class="review-composer-panel">
-            <div class="review-auth-gate" id="reviewAuthGate">
-              <h4>Sign in to publish your review</h4>
-              <p>Quick Google verification helps keep studio reviews authentic and spam-free. Your email address is never shown publicly.</p>
-              <button type="button" class="btn btn-primary" id="reviewSignInBtn">
-                <span>Sign in with Google</span>
-              </button>
-            </div>
-
-            <div class="review-form-wrap" id="reviewFormWrap" hidden>
-              <div class="reviewer-bar">
-                <span id="reviewerBadge"></span>
-                <button type="button" class="review-signout-btn" id="reviewSignOutBtn">Sign out</button>
-              </div>
-
-              <form class="review-form" id="reviewForm" novalidate>
-                <div class="review-field">
-                  <span class="review-field-label">Your rating</span>
-                  <div class="star-picker-row">
-                    <div class="star-pick" role="radiogroup" aria-label="Star rating">
-                      <input type="radio" id="star1" name="revRating" value="1">
-                      <label for="star1" data-star="1" class="is-filled" aria-label="1 star">★</label>
-                      <input type="radio" id="star2" name="revRating" value="2">
-                      <label for="star2" data-star="2" class="is-filled" aria-label="2 stars">★</label>
-                      <input type="radio" id="star3" name="revRating" value="3">
-                      <label for="star3" data-star="3" class="is-filled" aria-label="3 stars">★</label>
-                      <input type="radio" id="star4" name="revRating" value="4">
-                      <label for="star4" data-star="4" class="is-filled" aria-label="4 stars">★</label>
-                      <input type="radio" id="star5" name="revRating" value="5" checked>
-                      <label for="star5" data-star="5" class="is-filled" aria-label="5 stars">★</label>
-                    </div>
-                    <span class="star-rating-label" id="revRatingLabel">5 / 5 — Excellent</span>
-                  </div>
-                </div>
-
-                <div class="form-row">
-                  <label>Your name
-                    <input type="text" id="revName" maxlength="60" placeholder="Your name" required>
-                  </label>
-                  <label>Service
-                    <select id="revService" required>
-                      <option value="Photography">Photography</option>
-                      <option value="Videography">Videography</option>
-                      <option value="Graphic Design">Graphic Design</option>
-                      <option value="Web Design &amp; SEO">Web Design &amp; SEO</option>
-                      <option value="Other">Other</option>
-                    </select>
-                  </label>
-                </div>
-
-                <label>City or project context (optional)
-                  <input type="text" id="revLocation" maxlength="50" placeholder="e.g. Lisbon · Brand Launch">
-                </label>
-
-                <label>
-                  <span class="review-label-row">
-                    <span>Your review</span>
-                    <span class="review-char-count tabular" id="revCharCount">0 / 600</span>
-                  </span>
-                  <textarea id="revComment" rows="4" maxlength="600" placeholder="Tell others what it was like working with AKS Visuals..." required></textarea>
-                </label>
-
-                <div class="review-form-actions">
-                  <button type="submit" class="btn btn-primary" id="revSubmitBtn">Publish Review</button>
-                </div>
-              </form>
-            </div>
-
-            <p class="inline-feedback" id="revStatus" role="status"></p>
-          </div>
-        </div>
+        <p class="reviews-note">Have you recently worked with AKS Visuals? Send your feedback on WhatsApp to be featured here.</p>
       </div>
     </div>
 
@@ -922,15 +889,15 @@
 
             <div class="about-stats">
               <div>
-                <strong class="tabular">4</strong>
+                <strong class="tabular" data-n="4">4</strong>
                 <span>Core creative disciplines</span>
               </div>
               <div>
-                <strong class="tabular">1</strong>
+                <strong class="tabular" data-n="1">1</strong>
                 <span>Direct WhatsApp desk</span>
               </div>
               <div>
-                <strong class="tabular">100%</strong>
+                <strong class="tabular" data-n="100" data-s="%">100%</strong>
                 <span>Story-led direction</span>
               </div>
             </div>
@@ -990,14 +957,20 @@
             </div>
 
             <div class="desk-links">
-              <a href="tel:+351920050017">
-                <span>Phone</span>
-                <strong class="tabular">+351 920 050 017</strong>
-              </a>
-              <a href="mailto:ashishkc04@gmail.com">
-                <span>Email</span>
-                <strong>ashishkc04@gmail.com</strong>
-              </a>
+              <div class="desk-link-item">
+                <a href="tel:+351920050017">
+                  <span>Phone</span>
+                  <strong class="tabular">+351 920 050 017</strong>
+                </a>
+                <button type="button" class="copy-chip" data-copy="+351 920 050 017" data-label="Phone number">Copy</button>
+              </div>
+              <div class="desk-link-item">
+                <a href="mailto:ashishkc04@gmail.com">
+                  <span>Email</span>
+                  <strong>ashishkc04@gmail.com</strong>
+                </a>
+                <button type="button" class="copy-chip" data-copy="ashishkc04@gmail.com" data-label="Email address">Copy</button>
+              </div>
             </div>
           </div>
 
@@ -1106,7 +1079,7 @@
     <div class="footer-top">
       <div class="footer-brand-col">
         <a href="#home" data-nav="home" class="footer-brand">
-          <img src="assets/aks-logo.jpg" alt="" class="footer-logo-mark" referrerpolicy="no-referrer">
+          <img src="assets/aks-monogram-icon.jpg" alt="" class="footer-logo-mark" referrerpolicy="no-referrer">
           <div>
             <span class="footer-wordmark">AKS Visuals</span>
             <p class="footer-address">Rua da Graça 60-1 <span aria-hidden="true">·</span> Lisbon</p>
@@ -1157,7 +1130,7 @@
   <svg viewBox="0 0 24 24" class="icon-wa-fab" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15L2 22l5.15-1.35A10 10 0 1 0 12 2Zm0 18.2a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-3.06.8.82-2.98-.2-.31A8.2 8.2 0 1 1 12 20.2Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.17.25-.64.8-.78.97-.15.17-.29.19-.54.06a6.73 6.73 0 0 1-1.98-1.22 7.45 7.45 0 0 1-1.38-1.71c-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.13-.55-1.34-.76-1.83-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.55c.13.17 1.74 2.66 4.21 3.73.59.25 1.05.4 1.4.51.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
 </a>
 
-<!-- Fullscreen Portfolio Lightbox -->
+<!-- Fullscreen Portfolio Case-Study Lightbox -->
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
   <div class="lightbox-backdrop" id="lbBackdrop"></div>
   <div class="lightbox-panel">
@@ -1167,23 +1140,43 @@
         <h3 id="lbTitle"></h3>
       </div>
       <div class="lightbox-controls">
-        <span class="lightbox-count tabular" id="lbCount">1 / 11</span>
+        <span class="lightbox-count tabular" id="lbCount">1 / 13</span>
         <button type="button" class="lb-icon-btn" id="lbPrev" aria-label="Previous image">‹</button>
         <button type="button" class="lb-icon-btn" id="lbNext" aria-label="Next image">›</button>
         <button type="button" class="lb-icon-btn lb-close" id="lbClose" aria-label="Close lightbox">×</button>
       </div>
     </div>
-    <div class="lightbox-stage">
-      <img id="lbImg" src="" alt="" referrerpolicy="no-referrer">
-    </div>
-    <div class="lightbox-foot">
-      <p id="lbDesc"></p>
-      <a id="lbWa" href="https://wa.me/351920050017" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Book similar on WhatsApp</a>
+    <div class="lightbox-body-grid">
+      <div class="lightbox-stage">
+        <img id="lbImg" src="" alt="" referrerpolicy="no-referrer">
+      </div>
+      <aside class="lb-case-side">
+        <p class="lb-summary" id="lbDesc"></p>
+        <div class="lb-specs" id="lbSpecs"></div>
+        <div class="lb-block">
+          <h4>The Story</h4>
+          <p id="lbStory"></p>
+        </div>
+        <div class="lb-block">
+          <h4>Approach</h4>
+          <p id="lbApproach"></p>
+        </div>
+        <div class="lb-block">
+          <h4>Deliverables</h4>
+          <ul class="lb-tags" id="lbDeliverables"></ul>
+        </div>
+        <div class="lb-side-actions">
+          <a id="lbWa" href="https://wa.me/351920050017" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Book similar on WhatsApp</a>
+          <button type="button" id="lbBriefBtn" class="btn btn-outline btn-full">Inquire via contact form</button>
+        </div>
+      </aside>
     </div>
   </div>
 </div>
 
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="projects-data.js"></script>
 <script src="script.js"></script>
-<script type="module" src="reviews.js"></script>
 </body>
 </html>
